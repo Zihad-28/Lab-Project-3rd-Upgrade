@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MainApp",
+            "request": "launch",
+            "mainClass": "animesuggestiongenerator.MainApp",
+            "projectName": "Anime Suggestion Generator 4th Upgrade adding Filter_69bae4fa"
+        },
+        {
+            "type": "java",
+            "name": "MainApp",
+            "request": "launch",
+            "mainClass": "animesuggestiongenerator.MainApp",
+            "projectName": "Anime Suggestion Generator Using API_8162d623"
+        },
+        {
+            "type": "java",
+            "name": "Launch Anime Suggestion Generator",
+            "request": "launch",
+            "mainClass": "animesuggestiongenerator.MainApp",
+            "projectName": "AnimeSuggestionGenerator"
+        }
+    ]
+}
